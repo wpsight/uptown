@@ -20,8 +20,7 @@
 			
 			<a href="http://wordpress.org/" rel="generator"><?php printf( __( 'Proudly powered by %s', 'uptown' ), 'WordPress' ); ?></a>
 			<span class="sep"> | </span>
-			<?php printf( __( 'Theme: %1$s by %2$s.', 'uptown' ), 'upTown', '<a href="https://wpcasa.com" rel="designer">WPCasa</a>' ); ?>
-
+			<?php printf( __( 'Theme: %1$s by %2$s.', 'uptown' ), 'upTown', '<a href="'. esc_url( 'https://wpcasa.com' ) . '" rel="designer">WPCasa</a>' ); ?>
 		</div><!-- .site-info -->
 
 	</footer><!-- #colophon -->
