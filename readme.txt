@@ -29,6 +29,12 @@ Yes, upTown is fully GDPR-compliant. It does not load anything from a third-part
 * Made theme GDPR-compliant
 * Load fonts local and not from Google Fonts anymore
 
+= 1.1.0 =
+* Improvements
+
+= 1.0.2 =
+* Bugfixes
+
 = 1.0.1 =
 * Improvements
 
