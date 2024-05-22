@@ -18,6 +18,10 @@ upTown is a simple and clean personal blog theme. Use it in combination with the
 
 In general, yes. But you get the full power of upTown when you use it for clear, stunning real estate websites.
 
+= Is this theme GDPR-compliant? =
+
+Yes, upTown is fully GDPR-compliant. It does not load anything from a third-party server, such as Google Fonts or other data. Please keep in mind that this only applies to the theme. If you use additional plugins or display your listings on a Google Map, please make sure to take care of the GDPR your self.
+
 == Changelog ==
 = 1.2.0 =
 * Adaptations to comply with the current Codex

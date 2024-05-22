@@ -41,14 +41,6 @@ if ( ! function_exists( 'uptown_setup' ) ) {
 	function uptown_setup() {
 	
 		/**
-		 * Make theme available for translation
-		 * Translations can be filed in the /languages/ directory
-		 * If you're building a theme based on upTown, use a find and replace
-		 * to change 'uptown' to the name of your theme in all the template files
-		 */
-		load_theme_textdomain( 'uptown', get_template_directory() . '/languages' );
-	
-		/**
 		 * Add default posts and comments RSS feed links to head
 		 */
 		add_theme_support( 'automatic-feed-links' );
