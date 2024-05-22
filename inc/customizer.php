@@ -29,7 +29,6 @@ function uptown_customize_register( $wp_customize ) {
  * Binds JS handlers to make Theme Customizer preview reload changes asynchronously.
  *
  * @uses wp_enqueue_script()
- * @uses get_template_directory_uri()
  *
  * @since 1.0
  */
@@ -37,7 +36,7 @@ function uptown_customize_register( $wp_customize ) {
 add_action( 'customize_preview_init', 'uptown_customize_preview_js' );
 
 function uptown_customize_preview_js() {
-	wp_enqueue_script( 'uptown_customizer', get_template_directory_uri() . '/js/customizer.js', array( 'customize-preview' ), '20131017', true );
+	wp_enqueue_script( 'uptown_customizer', UPTOWN_THEME_URI . 'js/customizer.js', array( 'customize-preview' ), '20131017', true );
 }
 
 

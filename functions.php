@@ -13,9 +13,19 @@
 if ( ! isset( $content_width ) )
 	$content_width = 640; /* pixels */
 
+define( 'UPTOWN_THEME_DIR', trailingslashit( get_template_directory() ) );
+define( 'UPTOWN_THEME_URI', trailingslashit( get_template_directory_uri() ) );
+
+$uptown_theme = wp_get_theme( 'uptown' );
+if ( $uptown_theme->exists() ) {
+
+    define( 'UPTOWN_THEME_VERSION', $uptown_theme->Version );
+
+}
+
 
 /**
- * Sets up theme defaults and registers support for various WordPress features.
+ * Sets up theme defaults and register support for various WordPress features.
  *
  * Note that this function is hooked into the after_setup_theme hook, which runs
  * before the init hook. The init hook is too late for some features, such as indicating
@@ -69,7 +79,7 @@ if ( ! function_exists( 'uptown_setup' ) ) {
 		) );
 	
 		/**
-		 * Setup the WordPress core custom background feature.
+		 * Set up the WordPress core custom background feature.
 		 */
 		add_theme_support( 'custom-background', apply_filters( 'uptown_custom_background_args', array(
 			'default-color' => 'e2e2e2',
@@ -121,9 +131,9 @@ function uptown_scripts() {
 		wp_enqueue_script( 'comment-reply' );
 
 	if ( is_singular() && wp_attachment_is_image() )
-		wp_enqueue_script( 'uptown-keyboard-image-navigation', get_template_directory_uri() . '/js/keyboard-image-navigation.js', array( 'jquery' ), '20120202' );
+		wp_enqueue_script( 'uptown-keyboard-image-navigation', UPTOWN_THEME_URI . 'js/keyboard-image-navigation.js', array( 'jquery' ), '20120202' );
 	
-	wp_register_style( 'oswald-lora', 'http://fonts.googleapis.com/css?family=Oswald|Lora:400,700', false, '1.0', 'all' );
+	wp_register_style( 'oswald-lora', UPTOWN_THEME_URI . 'uptown-fonts.css', false, UPTOWN_THEME_VERSION, 'all' );
 	wp_enqueue_style( 'oswald-lora');
 
 }
@@ -134,7 +144,7 @@ function uptown_scripts() {
  *
  * @since 1.0
  */
-require get_template_directory() . '/inc/helpers.php';
+require UPTOWN_THEME_DIR . 'inc/helpers.php';
 
 
 /**
@@ -142,7 +152,7 @@ require get_template_directory() . '/inc/helpers.php';
  *
  * @since 1.0
  */
-require get_template_directory() . '/inc/custom-header.php';
+require UPTOWN_THEME_DIR . 'inc/custom-header.php';
 
 
 /**
@@ -150,7 +160,7 @@ require get_template_directory() . '/inc/custom-header.php';
  *
  * @since 1.0
  */
-require get_template_directory() . '/inc/template-tags.php';
+require UPTOWN_THEME_DIR . 'inc/template-tags.php';
 
 
 /**
@@ -158,7 +168,7 @@ require get_template_directory() . '/inc/template-tags.php';
  *
  * @since 1.0
  */
-require get_template_directory() . '/inc/extras.php';
+require UPTOWN_THEME_DIR . 'inc/extras.php';
 
 
 /**
@@ -166,4 +176,4 @@ require get_template_directory() . '/inc/extras.php';
  *
  * @since 1.0
  */
-require get_template_directory() . '/inc/customizer.php';
+require UPTOWN_THEME_DIR . 'inc/customizer.php';

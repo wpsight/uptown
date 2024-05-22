@@ -3,7 +3,7 @@
  * Description: Used to style the TinyMCE editor.
  */
 
-@import url(http://fonts.googleapis.com/css?family=Oswald|Lora:400,700);
+@import url(fonts/uptown-fonts.css);
 
 * {
 	line-height: 1.8;	
