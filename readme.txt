@@ -1,0 +1,40 @@
+=== upTown ===
+Contributors: wpsight, kybernetikservices, mrinal013
+Tags: two-columns, right-sidebar, grid-layout, custom-background, custom-colors, custom-header, custom-menu, editor-style, featured-images, full-width-template, sticky-post, threaded-comments, translation-ready
+Requires at least: 5.0
+Tested up to: 6.5
+Stable tag: 1.2.0
+License: GPLv2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+
+upTown is a clean theme. Build in combination with the WPCasa plugin a fully-featured real estate website with listings editor and property search.
+
+== Description ==
+upTown is a simple and clean personal blog theme. Use it in combination with the WPCasa plugin to easily build a fully-featured real estate website with listings editor and property search.
+
+== Frequently Asked Questions ==
+
+= Will this theme work without WPCasa plugin? =
+
+In general, yes. But you get the full power of upTown when you use it for clear, stunning real estate websites.
+
+== Changelog ==
+= 1.2.0 =
+* Adaptations to comply with the current Codex
+* Support translation on [WordPress GlotDic](https://translate.wordpress.org/projects/wp-themes/uptown/)
+* Made theme GDPR-compliant
+* Load fonts local and not from Google Fonts anymore
+
+= 1.0.1 =
+* Improvements
+
+= 1.0 =
+* Very first version 1.0
+
+== Upgrade Notice ==
+
+= 1.2.0 =
+This version supports translation from [WordPress GlotDic](https://translate.wordpress.org/projects/wp-themes/uptown/) and load fonts local and not from Google Fonts anymore. This theme is now GDPR-compliant.
+
+== Resources ==
+* none
