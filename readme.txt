@@ -28,6 +28,7 @@ Yes, upTown is fully GDPR-compliant. It does not load anything from a third-part
 * Support translation on [WordPress GlotDic](https://translate.wordpress.org/projects/wp-themes/uptown/)
 * Made theme GDPR-compliant
 * Load fonts local and not from Google Fonts anymore
+* Fixed layout pagination issues
 
 = 1.1.0 =
 * Improvements
