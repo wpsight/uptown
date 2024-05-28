@@ -48,7 +48,19 @@ Yes, upTown is fully GDPR-compliant. It does not load anything from a third-part
 This version supports translation from [WordPress GlotDic](https://translate.wordpress.org/projects/wp-themes/uptown/) and load fonts local and not from Google Fonts anymore. This theme is now GDPR-compliant.
 
 == Resources ==
-* none
+This theme bundles the following third-party resources:
+
+=== Fonts ===
+
+Oswald
+Designed by Vernon Adams, Kalapi Gajjar, Cyreal https://fonts.google.com/specimen/Oswald/about
+License: These fonts are licensed under the Open Font License https://openfontlicense.org/
+Source: https://fonts.google.com/specimen/Oswald
+
+Lora
+Designed by Cyreal https://fonts.google.com/specimen/Lora/about
+License: These fonts are licensed under the Open Font License https://openfontlicense.org/
+Source: https://fonts.google.com/specimen/Lora
 
 == Copyright ==
 
