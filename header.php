@@ -2,7 +2,7 @@
 /**
  * The Header for our theme.
  *
- * Displays all of the <head> section and everything up till <div id="content">
+ * Displays all the <head> section and everything up till <div id="content">
  *
  * @package upTown
  */

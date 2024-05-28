@@ -22,7 +22,11 @@ if ( $uptown_theme->exists() ) {
     define( 'UPTOWN_THEME_VERSION', $uptown_theme->Version );
 
 }
+else {
 
+    define( 'UPTOWN_THEME_VERSION', $wp_version );
+
+}
 
 /**
  * Sets up theme defaults and register support for various WordPress features.
@@ -41,7 +45,7 @@ if ( ! function_exists( 'uptown_setup' ) ) {
 	function uptown_setup() {
 	
 		/**
-		 * Add default posts and comments RSS feed links to head
+		 * Add default posts and comment RSS feed links to head
 		 */
 		add_theme_support( 'automatic-feed-links' );
 		
