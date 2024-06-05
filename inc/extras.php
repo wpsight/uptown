@@ -42,7 +42,7 @@ function uptown_page_menu_args( $args ) {
  * @since 1.0
  */
  
-add_filter( 'wp_title', 'uptown_wp_title', 10, 2 );
+// add_filter( 'wp_title', 'uptown_wp_title', 10, 2 );
 
 function uptown_wp_title( $title, $sep ) {
 

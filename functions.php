@@ -86,6 +86,66 @@ if ( ! function_exists( 'uptown_setup' ) ) {
 		 * Add post editor style.
 		 */
 		add_editor_style( 'style-editor.css' );
+
+		/**
+		 * Enable support for responsive-embeds feature
+		 *
+		 * @link https://developer.wordpress.org/block-editor/how-to-guides/themes/theme-support/#responsive-embedded-content
+		 */
+		add_theme_support( 'responsive-embeds' );
+
+		/**
+		 * Enable support for wp-block-styles feature
+		 *
+		 * @link https://developer.wordpress.org/block-editor/how-to-guides/themes/theme-support/#opinionated-block-styles
+		 */
+		add_theme_support( 'wp-block-styles' );
+
+		/**
+		 * Enable support for wide alignment feature
+		 *
+		 * @link https://developer.wordpress.org/block-editor/how-to-guides/themes/theme-support/#wide-alignment
+		 */
+		add_theme_support( 'align-wide' );
+
+		/**
+		 * Enable HTML5 feature to allow the use of HTML5 markup
+		 * 
+		 * @link https://developer.wordpress.org/reference/functions/add_theme_support/#parameters
+		 * @link https://codex.wordpress.org/Theme_Markup
+		 */
+		$args = array(
+			'search-form',
+			'comment-form',
+			'comment-list',
+			'gallery',
+			'caption',
+		
+			'meta',
+			'style',
+			'script',
+		);
+		add_theme_support( 'html5', $args );
+
+		/**
+		 * Enable theme logo support
+		 * 
+		 * @link https://developer.wordpress.org/reference/functions/add_theme_support/#parameters
+		 * @link https://codex.wordpress.org/Theme_Logo
+		 */
+		add_theme_support( 'custom-logo' );
+
+		/**
+		 * Enable to add custom CSS support
+		 * 
+		 * @link https://github.com/WordPress/gutenberg/pull/49396
+		 */
+		// add_theme_support( 'register_block_style' );
+
+		/**
+		 * Enable to use block patterns
+		 */
+		// add_theme_support( 'register_block_pattern' );
 	}
 
 } // endif uptown_setup
