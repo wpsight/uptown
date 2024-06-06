@@ -621,6 +621,9 @@ a.button:visited {
     color: #fff !important;
 	text-decoration: none;
 }
+.menu > .menu-item-has-children > a {
+    margin-right: 0;
+}
 
 .main-navigation ul ul {
 	position: absolute;

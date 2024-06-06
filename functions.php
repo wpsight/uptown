@@ -183,6 +183,12 @@ function uptown_scripts() {
 
 	wp_enqueue_style( 'uptown-style', get_stylesheet_uri() );
 
+	wp_enqueue_style( 'uptown-menu', UPTOWN_THEME_URI . 'css/menu.css' );
+
+	wp_enqueue_style('font-awesome', UPTOWN_THEME_URI . 'css/all.css' );
+
+	wp_enqueue_script( 'uptown-menu', UPTOWN_THEME_URI . 'js/menu.js', array( 'jquery' ), UPTOWN_THEME_VERSION, array( 'in_footer' => true ) );
+
 	if ( is_singular() && comments_open() && get_option( 'thread_comments' ) )
 		wp_enqueue_script( 'comment-reply' );
 

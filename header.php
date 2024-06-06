@@ -55,15 +55,17 @@
 	
 	</div><!-- #masthead-wrap -->
 	
-	<div id="site-navigation-wrap" class="main-navigation-wrap wrap">
-	
-		<nav id="site-navigation" class="main-navigation clear" role="navigation">
+	<?php if (has_nav_menu('primary')) : ?>
+	<div class="menu-container site-navigation-wrap">
+	<div id="site-header-menu" class="site-header-menu site-navigation-wrap">
+		<nav id="site-navigation" class="main-navigation clear" role="navigation" aria-label="<?php _e( 'Primary menu', 'uptown' ); ?>">
 			
-			<?php wp_nav_menu( array( 'theme_location' => 'primary' ) ); ?>
+			<?php wp_nav_menu( array( 'theme_location' => 'primary', 'depth' => 3, ) ); ?>
 			
 		</nav><!-- #site-navigation -->
-	
+	</div>
 	</div><!-- #site-navigation-wrap -->
+	<?php endif; ?>
         
 	<?php get_template_part( 'content', 'subheader' ); ?>
 	
