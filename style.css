@@ -1,17 +1,17 @@
-/*
-Theme Name: upTown
-Theme URI: https://wpcasa.com/downloads/uptown/
-Author: WPSight
-Author URI: https://wpcasa.com
-Description: upTown is a simple and clean personal blog theme. Use it in combination with the WPCasa plugin to easily build a fully-featured real estate website with listings editor and property search.
-Tags: two-columns, right-sidebar, grid-layout, custom-background, custom-colors, custom-header, custom-menu, editor-style, featured-images, full-width-template, sticky-post, threaded-comments, translation-ready
-Version: 1.2.1
+/**
+Theme Name: 	upTown
+Theme URI: 		https://wpcasa.com/downloads/uptown/
+Author: 		WPSight
+Author URI: 	https://wpcasa.com
+Description: 	upTown is a simple and clean personal blog theme. Use it in combination with the WPCasa plugin to easily build a fully-featured real estate website with listings editor and property search.
+Tags: 			two-columns, right-sidebar, grid-layout, custom-background, custom-colors, custom-header, custom-menu, editor-style, featured-images, full-width-template, sticky-post, threaded-comments, translation-ready
+Version: 		1.3.0
 Requires at least: 5.0
-Tested up to: 6.5
-Requires PHP: 7.4
-License: GNU General Public License v2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Text Domain: uptown
+Tested up to: 	6.6
+Requires PHP: 	7.4
+License: GNU 	General Public License v2 or later
+License URI: 	http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: 	uptown
 
 This theme, like WordPress, is licensed under the GPL.
 Use it to make something cool, have fun, and share what you've learned with others.
@@ -22,7 +22,7 @@ Resetting and rebuilding styles have been helped along thanks to the fine work o
 Eric Meyer http://meyerweb.com/eric/tools/css/reset/index.html
 along with Nicolas Gallagher and Jonathan Neal http://necolas.github.com/normalize.css/
 and Blueprint http://www.blueprintcss.org/
-*/
+**/
 
 /* =Reset
 -------------------------------------------------------------- */
