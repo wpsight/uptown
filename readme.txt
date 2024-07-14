@@ -7,10 +7,10 @@ Stable tag: 1.3.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-upTown is a clean theme. Build in combination with the WPCasa plugin a fully-featured real estate website with listings editor and property search.
+upTown is a clean theme. Build in combination with the WPCasa plugin a fully-featured real estate website with listing editor and property search. Take a look at the [fully functional demo site](https://demo.wpcasa.com/uptown).
 
 == Description ==
-upTown is a simple and clean personal blog theme. Use it in combination with the WPCasa plugin to easily build a fully-featured real estate website with listings editor and property search.
+upTown is a simple and clean personal blog theme. Use it in combination with the WPCasa plugin to easily build a fully-featured real estate website with listing editor and property search. Take a look at the [fully functional demo site](https://demo.wpcasa.com/uptown).
 
 == Frequently Asked Questions ==
 
