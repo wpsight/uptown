@@ -3,7 +3,7 @@
  * Description: Used to style the TinyMCE editor.
  */
 
-@import url(fonts/uptown-fonts.css);
+@import url(../uptown-fonts.min.css);
 
 * {
 	line-height: 1.8;	
