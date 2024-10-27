@@ -59,9 +59,9 @@
 		}
 
 
-		$tag = is_front_page() ? 'h1' : 'div';
+		$description_tag = is_front_page() ? 'h1' : 'div';
 		?>
-		<<?php echo esc_html( $tag ); ?> class="site-description"><?php echo esc_html( bloginfo( 'description' ) ); ?></<?php echo esc_html( $tag ); ?>> 
+		<<?php echo esc_html( $description_tag ); ?> class="site-description"><?php echo esc_html( bloginfo( 'description' ) ); ?></<?php echo esc_html( $description_tag ); ?>> 
 			
 			<?php if( get_option( 'header-right' ) ) { ?>	
 				<div class="site-header-right">
