@@ -16,6 +16,15 @@
 			$( '.site-description' ).text( to );
 		} );
 	} );
+	wp.customize( 'deactivate_tagline', function( value ) {		
+		value.bind( function( to ) {			
+			if( true == to ) {
+				$( '.site-description' ).css( 'display', 'none' );
+			} else {
+				$( '.site-description' ).css( 'display', 'block' );
+			}
+		} );
+	} );
 	wp.customize( 'header-right', function( value ) {
 		value.bind( function( to ) {
 			$( '.site-header-right' ).text( to );

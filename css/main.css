@@ -552,6 +552,10 @@ a.button:visited {
   text-decoration: none;
 }
 
+.site-branding img {
+  max-width: 150px;
+}
+
 .site-branding em {
   color: #43a97b;
   font-style: normal;

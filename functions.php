@@ -151,14 +151,6 @@ if ( ! function_exists( 'uptown_setup' ) ) {
 		add_theme_support( 'html5', $args );
 
 		/**
-		 * Enable theme logo support
-		 * 
-		 * @link https://developer.wordpress.org/reference/functions/add_theme_support/#parameters
-		 * @link https://codex.wordpress.org/Theme_Logo
-		 */
-		add_theme_support( 'custom-logo' );
-
-		/**
 		 * Enable to add custom CSS support
 		 * 
 		 * @link https://github.com/WordPress/gutenberg/pull/49396

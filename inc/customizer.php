@@ -22,6 +22,8 @@ function uptown_customize_register( $wp_customize ) {
 	$wp_customize->get_setting( 'blogdescription' )->transport  = 'postMessage';
 	$wp_customize->get_setting( 'header_textcolor' )->transport = 'postMessage';
 
+	$wp_customize->remove_control( 'display_header_text' );
+
 }
 
 
@@ -52,9 +54,40 @@ function uptown_customize_preview_js() {
 add_action( 'customize_register', 'uptown_customize_register_logo' );
 
 function uptown_customize_register_logo( $wp_customize ) {
+
+	// Set logo image
+	$wp_customize->add_setting( 'wpcasa_logo', array(
+        'capability'		=> 'edit_theme_options',
+		'sanitize_callback'	=> 'esc_url',
+		'type'				=> 'theme_mod',
+		'default'			=> get_template_directory_uri() . '/img/logo.png',
+		
+	));
+	
+	// Add logo upload control
+	$wp_customize->add_control( new WP_Customize_Upload_Control( $wp_customize, 'wpcasa_logo', array(
+		'label'				=> __( 'Logo', 'wpcasa-oslo' ),
+		'section'			=> 'title_tagline',
+		'settings'			=> 'wpcasa_logo',
+		'priority'			=> 9,
+	)));
+
+	// Set tagline deactivation option
+	$wp_customize->add_setting( 'deactivate_tagline', array(
+		'default'			=> false,
+		'type'				=> 'theme_mod',
+		'transport'			=> 'postMessage',
+		'sanitize_callback'	=> 'sanitize_text_field'
+	));
+
+	$wp_customize->add_control( 'customize_tagline', array(
+		'section'   		=> 'title_tagline',
+		'label'     		=> __( 'Hide tagline', 'wpcasa-oslo' ),
+		'type'      		=> 'checkbox',
+		'settings'			=> 'deactivate_tagline'
+	));
 	
 	// Add setting header right
-	
 	$wp_customize->add_setting(
 		'header-right',
 		array(

@@ -35,16 +35,35 @@
 	<div id="masthead-wrap" class="site-header-wrap wrap">
 	
 		<header id="masthead" class="site-header" role="banner">
-    	    
+
+		<?php
+		/**
+		 * We check individual logo settings here. If there is an alternative
+		 * logo and the option of the individual page is activated, we use it.
+		 * If not the regular logo is used.
+		 */					 
+		$logo = apply_filters( 'wpsight_uptown_logo', get_theme_mod( 'wpcasa_logo' ) );
+		
+		if ( ! empty( $logo ) ) {
+			?>
+			<div class="site-branding">
+				<a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home"><img src="<?php echo esc_url( $logo ); ?>" alt="<?php bloginfo( 'name' ); ?>" /></a>
+			</div><!-- #site-branding -->			
+			<?php
+		} else {
+			?>
 			<div class="site-branding">
 				<a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home"><?php bloginfo( 'name' ); ?></a>
 			</div><!-- #site-branding -->
+			<?php
+		}
+
+
+		$tag = is_front_page() ? 'h1' : 'div';
+		?>
+		<<?php echo esc_html( $tag ); ?> class="site-description"><?php echo esc_html( bloginfo( 'description' ) ); ?></<?php echo esc_html( $tag ); ?>> 
 			
-			<?php $tag = is_front_page() ? 'h1' : 'div'; ?>
-			<<?php echo $tag; ?> class="site-description"><?php bloginfo( 'description' ); ?></<?php echo $tag; ?>>
-			
-			<?php if( get_option( 'header-right' ) ) { ?>
-			
+			<?php if( get_option( 'header-right' ) ) { ?>	
 				<div class="site-header-right">
 				<?php echo get_option( 'header-right' ); ?>
 				</div>
