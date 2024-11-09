@@ -36,39 +36,40 @@
 	
 		<header id="masthead" class="site-header" role="banner">
 
-		<?php
-		/**
-		 * We check individual logo settings here. If there is an alternative
-		 * logo and the option of the individual page is activated, we use it.
-		 * If not the regular logo is used.
-		 */					 
-		$logo = apply_filters( 'wpsight_uptown_logo', get_theme_mod( 'wpcasa_logo', get_template_directory_uri() . '/img/logo.png' ) );
-		
-		if ( ! empty( $logo ) ) {
-			?>
-			<div class="site-branding">
-				<a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home"><img src="<?php echo esc_url( $logo ); ?>" alt="<?php bloginfo( 'name' ); ?>" /></a>
-			</div><!-- #site-branding -->			
 			<?php
-		} else {
-			?>
-			<div class="site-branding">
-				<a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home"><?php bloginfo( 'name' ); ?></a>
-			</div><!-- #site-branding -->
-			<?php
-		}
+			/**
+			 * We check individual logo settings here. If there is an alternative
+			 * logo and the option of the individual page is activated, we use it.
+			 * If not the regular logo is used.
+			 */					 
+			$logo = apply_filters( 'wpsight_uptown_logo', get_theme_mod( 'wpcasa_logo', get_template_directory_uri() . '/img/logo.png' ) );
+			
+			if ( ! empty( $logo ) ) {
+				?>
+				<div class="site-branding">
+					<a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home"><img src="<?php echo esc_url( $logo ); ?>" alt="<?php bloginfo( 'name' ); ?>" /></a>
+				</div><!-- #site-branding -->			
+				<?php
+			} else {
+				?>
+				<div class="site-branding">
+					<a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home"><?php bloginfo( 'name' ); ?></a>
+				</div><!-- #site-branding -->
+				<?php
+			}
 
-		$show_description = get_theme_mod( 'deactivate_tagline' );
-		if ( empty( $show_description ) ) {
-			$description_tag = is_front_page() ? 'h1' : 'div';
-			?>
-			<<?php echo esc_html( $description_tag ); ?> class="site-description"><?php echo esc_html( bloginfo( 'description' ) ); ?></<?php echo esc_html( $description_tag ); ?>> 
-			<?php
-		}
-		?>
-			<?php if( get_option( 'header-right' ) ) { ?>	
+			$show_description = get_theme_mod( 'deactivate_tagline' );
+			if ( empty( $show_description ) ) {
+				$description_tag = is_front_page() ? 'h1' : 'div';
+				?>
+				<<?php echo esc_html( $description_tag ); ?> class="site-description"><?php echo esc_html( bloginfo( 'description' ) ); ?></<?php echo esc_html( $description_tag ); ?>> 
+				<?php
+			}
+			
+			$header_right = get_option( 'header-right', __( 'Call us today - 1 (800) 234 567', 'uptown' ) );
+			if( ! empty( $header_right ) ) { ?>	
 				<div class="site-header-right">
-				<?php echo get_option( 'header-right' ); ?>
+				<?php echo $header_right; ?>
 				</div>
 			
 			<?php } ?>
