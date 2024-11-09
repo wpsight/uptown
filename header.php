@@ -42,7 +42,7 @@
 		 * logo and the option of the individual page is activated, we use it.
 		 * If not the regular logo is used.
 		 */					 
-		$logo = apply_filters( 'wpsight_uptown_logo', get_theme_mod( 'wpcasa_logo' ) );
+		$logo = apply_filters( 'wpsight_uptown_logo', get_theme_mod( 'wpcasa_logo', get_template_directory_uri() . '/img/logo.png' ) );
 		
 		if ( ! empty( $logo ) ) {
 			?>
@@ -58,11 +58,14 @@
 			<?php
 		}
 
-
-		$description_tag = is_front_page() ? 'h1' : 'div';
+		$show_description = get_theme_mod( 'deactivate_tagline' );
+		if ( empty( $show_description ) ) {
+			$description_tag = is_front_page() ? 'h1' : 'div';
+			?>
+			<<?php echo esc_html( $description_tag ); ?> class="site-description"><?php echo esc_html( bloginfo( 'description' ) ); ?></<?php echo esc_html( $description_tag ); ?>> 
+			<?php
+		}
 		?>
-		<<?php echo esc_html( $description_tag ); ?> class="site-description"><?php echo esc_html( bloginfo( 'description' ) ); ?></<?php echo esc_html( $description_tag ); ?>> 
-			
 			<?php if( get_option( 'header-right' ) ) { ?>	
 				<div class="site-header-right">
 				<?php echo get_option( 'header-right' ); ?>
