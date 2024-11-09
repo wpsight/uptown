@@ -80,7 +80,6 @@ if ( ! function_exists( 'uptown_header_style' ) ) {
 		?>
 			.site-description {
 				position: absolute;
-				clip: rect(1px, 1px, 1px, 1px);
 			}
 		<?php
 			// If the user has set a custom color for the text use that
