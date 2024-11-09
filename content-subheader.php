@@ -2,9 +2,18 @@
 /**
  * @package upTown
  */
+$default  = '<div class="hero-title">Important Headline</div>' . "\n\n";
+	
+$default .= '<div class="hero-text">' . "\n";
+$default .= "\t" . '<p>Duis mollis, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit. Donec sed odio dui. Donec sed odio dui. Cras mattis consectetur purus sit amet fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget quam. <a href="#">Duis mollis</a>, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit. Donec sed odio dui. Donec sed odio dui. Cras mattis consectetur purus sit amet fermentum.</p>' . "\n";
+$default .= '</div>' . "\n\n";
+
+$default .= '<div class="hero-button">' . "\n";
+$default .= "\t" . '<a href="#" class="button">Call To Action</a>' . "\n";
+$default .= '</div>';
  
 // Get subheader content
-$subheader = wp_kses_post( get_option( 'subheader' ) );
+$subheader = wp_kses_post( get_option( 'subheader', $default ) );
 
 if( ! empty( $subheader ) ) {
 
