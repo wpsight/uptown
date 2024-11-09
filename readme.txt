@@ -3,7 +3,7 @@ Contributors: wpsight, kybernetikservices, mrinal013
 Tags: two-columns, right-sidebar, grid-layout, custom-background, custom-colors, custom-header, custom-menu, editor-style, featured-images, full-width-template, sticky-post, threaded-comments, translation-ready
 Requires at least: 5.0
 Tested up to: 6.7
-Stable tag: 1.4.0
+Stable tag: 1.4.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -23,19 +23,24 @@ In general, yes. But you get the full power of upTown when you use it for clear,
 Yes, upTown is fully GDPR-compliant. It does not load anything from a third-party server, such as Google Fonts or other data. Please keep in mind that this only applies to the theme. If you use additional plugins or display your listings on a Google Map, please make sure to take care of the GDPR your self.
 
 == Changelog ==
+= 1.4.1 =
+* We added a missing theme support for the new custom logo
+* We removed deprecated CSS
+* We removed the h1 from the page description and turned it into a paragraph (for SEO purposes)
+
 = 1.4.0 =
-* we added support for logo upload via the customizer
-* we added default text on front page sub header
-* fixed possible issue with theme version for loading assets
-* use of minified CSS to improve the loading speed of pages
-* improved compatibility with block editor
+* We added support for logo upload via the customizer
+* We added default text on front page sub header
+* Fixed possible issue with theme version for loading assets
+* Use of minified CSS to improve the loading speed of pages
+* Improved compatibility with block editor
 
 = 1.3.0 =
-* added accessible navigation
-* localized menu for accessibility
-* deleted unnecessary js file
-* fixed border style hover on submenu
-* code improvements
+* Added accessible navigation
+* Localized menu for accessibility
+* Deleted unnecessary js file
+* Fixed border style hover on submenu
+* Code improvements
 
 = 1.2.0 =
 * Adaptations to comply with the current Codex
@@ -57,6 +62,9 @@ Yes, upTown is fully GDPR-compliant. It does not load anything from a third-part
 * Very first version 1.0
 
 == Upgrade Notice ==
+= 1.4.1 =
+We added tuned some code, removed deprecated CSS and changed the h1 to p tag for the page description
+
 = 1.4.0 =
 We added support for logo upload via the customizer, fixed a possible issue with theme version for loading assets, improved CSS handling and compatibility with block editor
 
