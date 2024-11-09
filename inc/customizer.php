@@ -66,7 +66,7 @@ function uptown_customize_register_logo( $wp_customize ) {
 	
 	// Add logo upload control
 	$wp_customize->add_control( new WP_Customize_Upload_Control( $wp_customize, 'wpcasa_logo', array(
-		'label'				=> __( 'Logo', 'wpcasa-oslo' ),
+		'label'				=> __( 'Logo', 'uptown' ),
 		'section'			=> 'title_tagline',
 		'settings'			=> 'wpcasa_logo',
 		'priority'			=> 9,
@@ -82,7 +82,7 @@ function uptown_customize_register_logo( $wp_customize ) {
 
 	$wp_customize->add_control( 'customize_tagline', array(
 		'section'   		=> 'title_tagline',
-		'label'     		=> __( 'Hide tagline', 'wpcasa-oslo' ),
+		'label'     		=> __( 'Hide tagline', 'uptown' ),
 		'type'      		=> 'checkbox',
 		'settings'			=> 'deactivate_tagline'
 	));
