@@ -60,7 +60,7 @@
 
 			$show_description = get_theme_mod( 'deactivate_tagline' );
 			if ( empty( $show_description ) ) {
-				$description_tag = is_front_page() ? 'h1' : 'div';
+				$description_tag = is_front_page() ? 'p' : 'div';
 				?>
 				<<?php echo esc_html( $description_tag ); ?> class="site-description"><?php echo esc_html( bloginfo( 'description' ) ); ?></<?php echo esc_html( $description_tag ); ?>> 
 				<?php
