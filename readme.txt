@@ -63,7 +63,7 @@ Yes, upTown is fully GDPR-compliant. It does not load anything from a third-part
 
 == Upgrade Notice ==
 = 1.4.1 =
-We added tuned some code, removed deprecated CSS and changed the h1 to p tag for the page description
+We tuned some code, removed deprecated CSS and changed the h1 to p tag for the page description
 
 = 1.4.0 =
 We added support for logo upload via the customizer, fixed a possible issue with theme version for loading assets, improved CSS handling and compatibility with block editor
