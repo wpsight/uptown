@@ -73,7 +73,11 @@ if ( ! function_exists( 'uptown_setup' ) ) {
 		add_theme_support( 'automatic-feed-links' );
 		
 		add_theme_support( 'title-tag' );
-	
+
+		add_theme_support( 'custom-logo', array(
+			'width'  => 40
+		) );
+
 		/**
 		 * Enable support for Post Thumbnails on posts and pages
 		 *
