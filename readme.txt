@@ -25,6 +25,7 @@ Yes, upTown is fully GDPR-compliant. It does not load anything from a third-part
 == Changelog ==
 = 1.4.2 =
 * We improved the custom logo handling
+* We have added the WPCasa search form shortcode as default for the subheading when WPCasa is activated
 
 = 1.4.1 =
 * We added a missing theme support for the new custom logo
