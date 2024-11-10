@@ -41,77 +41,6 @@ function uptown_customize_preview_js() {
 	wp_enqueue_script( 'uptown_customizer', UPTOWN_THEME_URI . 'js/customizer.js', array( 'customize-preview' ), '20131017', true );
 }
 
-
-/**
- * Register custom customizer logo options
- *
- * @param object $wp_customize WP_Customize_Manager Theme Customizer object
- * @uses $wp_customize->add_setting()
- *
- * @since 1.0.1
- */
-
-add_action( 'customize_register', 'uptown_customize_register_logo' );
-
-function uptown_customize_register_logo( $wp_customize ) {
-
-	// Set logo image
-	$wp_customize->add_setting( 'wpcasa_logo', array(
-        'capability'		=> 'edit_theme_options',
-		'sanitize_callback'	=> 'esc_url',
-		'type'				=> 'theme_mod',
-		'default'			=> get_template_directory_uri() . '/img/logo.png',
-		
-	));
-	
-	// Add logo upload control
-	$wp_customize->add_control( new WP_Customize_Upload_Control( $wp_customize, 'wpcasa_logo', array(
-		'label'				=> __( 'Logo', 'uptown' ),
-		'section'			=> 'title_tagline',
-		'settings'			=> 'wpcasa_logo',
-		'priority'			=> 9,
-	)));
-
-	// Set tagline deactivation option
-	$wp_customize->add_setting( 'deactivate_tagline', array(
-		'default'			=> false,
-		'type'				=> 'theme_mod',
-		'transport'			=> 'postMessage',
-		'sanitize_callback'	=> 'sanitize_text_field'
-	));
-
-	$wp_customize->add_control( 'customize_tagline', array(
-		'section'   		=> 'title_tagline',
-		'label'     		=> __( 'Hide tagline', 'uptown' ),
-		'type'      		=> 'checkbox',
-		'settings'			=> 'deactivate_tagline'
-	));
-	
-	// Add setting header right
-	$wp_customize->add_setting(
-		'header-right',
-		array(
-			'default' 			=> __( 'Call us today - 1 (800) 234 567', 'uptown' ),
-			'type' 				=> 'option',
-			'sanitize_callback' => 'sanitize_text_field'
-		)
-	);
-	
-	$wp_customize->add_control(
-		new WP_Customize_Control(
-			$wp_customize,
-			'customize_header-right',
-			array(
-			    'label'    => __( 'Header Right', 'uptown' ),
-			    'section'  => 'title_tagline',
-			    'settings' => 'header-right'
-			)
-		)
-	);
-
-}
-
-
 /**
  * Register custom subheader options
  *
@@ -145,7 +74,11 @@ function uptown_customize_register_subheader( $wp_customize ) {
 	$default .= '<div class="hero-button">' . "\n";
 	$default .= "\t" . '<a href="#" class="button">Call To Action</a>' . "\n";
 	$default .= '</div>';
-	
+
+	if ( is_plugin_active( 'wpcasa/wpcasa.php' ) ) {
+		$default = '[wpsight_listings_search]';
+	}
+
 	$wp_customize->add_setting(
 		'subheader',
 		array(

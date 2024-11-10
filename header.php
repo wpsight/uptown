@@ -41,9 +41,23 @@
 			 * We check individual logo settings here. If there is an alternative
 			 * logo and the option of the individual page is activated, we use it.
 			 * If not the regular logo is used.
-			 */					 
-			$logo = apply_filters( 'wpsight_uptown_logo', get_theme_mod( 'wpcasa_logo', get_template_directory_uri() . '/img/logo.png' ) );
-			
+			 */
+
+			// set default logo
+			$logo = apply_filters( 'wpsight_uptown_logo', UPTOWN_THEME_URI . '/img/logo.png' );
+
+            // remove default logo when site name (title) exists
+			if( ! empty( get_bloginfo( 'name' ) ) ) {
+				$logo = '';
+			}
+
+            // we get the custom logo, if available
+			$custom_logo_id = get_theme_mod( 'custom_logo' );
+            if( $custom_logo_id ) {
+				$arr  = wp_get_attachment_image_src( $custom_logo_id , 'full' );
+				$logo = apply_filters( 'wpsight_uptown_logo', $arr[0] );
+			}
+
 			if ( ! empty( $logo ) ) {
 				?>
 				<div class="site-branding">
