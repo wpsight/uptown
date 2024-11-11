@@ -75,6 +75,9 @@ function uptown_customize_register_subheader( $wp_customize ) {
 	$default .= "\t" . '<a href="#" class="button">Call To Action</a>' . "\n";
 	$default .= '</div>';
 
+	if( !function_exists( 'is_plugin_active' ) ) {
+		include_once(ABSPATH .'wp-admin/includes/plugin.php');
+	}
 	if ( is_plugin_active( 'wpcasa/wpcasa.php' ) ) {
 		$default = '[wpsight_listings_search]';
 	}

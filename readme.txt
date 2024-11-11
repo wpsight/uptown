@@ -3,7 +3,7 @@ Contributors: wpsight, kybernetikservices, mrinal013
 Tags: two-columns, right-sidebar, grid-layout, custom-background, custom-colors, custom-header, custom-menu, editor-style, featured-images, full-width-template, sticky-post, threaded-comments, translation-ready
 Requires at least: 5.0
 Tested up to: 6.7
-Stable tag: 1.4.2
+Stable tag: 1.4.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -23,6 +23,9 @@ In general, yes. But you get the full power of upTown when you use it for clear,
 Yes, upTown is fully GDPR-compliant. It does not load anything from a third-party server, such as Google Fonts or other data. Please keep in mind that this only applies to the theme. If you use additional plugins or display your listings on a Google Map, please make sure to take care of the GDPR your self.
 
 == Changelog ==
+= 1.4.3 =
+* We fixed a critical error when open the customizer
+
 = 1.4.2 =
 * We improved the custom logo handling
 * We have added the WPCasa search form shortcode as default for the subheading when WPCasa is activated
@@ -78,21 +81,6 @@ We added accessible navigation and made some code improvements and bug fixing
 = 1.2.0 =
 This version supports translation from [WordPress GlotDict](https://translate.wordpress.org/projects/wp-themes/uptown/) and load fonts local and not from Google Fonts anymore. This theme is now GDPR-compliant.
 
-== Resources ==
-This theme bundles the following third-party resources:
-
-=== Fonts ===
-
-Oswald
-Designed by Vernon Adams, Kalapi Gajjar, Cyreal https://fonts.google.com/specimen/Oswald/about
-License: These fonts are licensed under the Open Font License https://openfontlicense.org/
-Source: https://fonts.google.com/specimen/Oswald
-
-Lora
-Designed by Cyreal https://fonts.google.com/specimen/Lora/about
-License: These fonts are licensed under the Open Font License https://openfontlicense.org/
-Source: https://fonts.google.com/specimen/Lora
-
 == Copyright ==
 
 upTown WordPress Theme, (C) 2024 Kybernetik Services GmbH
@@ -107,3 +95,17 @@ This program is distributed in the hope that it will be useful,
 but WITHOUT ANY WARRANTY; without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
 GNU General Public License for more details.
+
+== Resources ==
+This theme bundles the following third-party resources:
+
+=== Fonts ===
+Oswald
+Designed by Vernon Adams, Kalapi Gajjar, Cyreal https://fonts.google.com/specimen/Oswald/about
+License: These fonts are licensed under the Open Font License https://openfontlicense.org/
+Source: https://fonts.google.com/specimen/Oswald
+
+Lora
+Designed by Cyreal https://fonts.google.com/specimen/Lora/about
+License: These fonts are licensed under the Open Font License https://openfontlicense.org/
+Source: https://fonts.google.com/specimen/Lora
