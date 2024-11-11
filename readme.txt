@@ -25,6 +25,7 @@ Yes, upTown is fully GDPR-compliant. It does not load anything from a third-part
 == Changelog ==
 = 1.4.3 =
 * We fixed a critical error when open the customizer
+* We have brought back the customizer settings for the header on the right and for hiding the tagline
 
 = 1.4.2 =
 * We improved the custom logo handling

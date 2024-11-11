@@ -42,6 +42,59 @@ function uptown_customize_preview_js() {
 }
 
 /**
+ * Register custom customizer logo options
+ *
+ * @param object $wp_customize WP_Customize_Manager Theme Customizer object
+ * @uses $wp_customize->add_setting()
+ *
+ * @since 1.0.1
+ */
+
+add_action( 'customize_register', 'uptown_customize_register_logo' );
+
+function uptown_customize_register_logo( $wp_customize ) {
+
+	// Set tagline deactivation option
+	$wp_customize->add_setting( 'deactivate_tagline', array(
+		'default'			=> false,
+		'type'				=> 'theme_mod',
+		'transport'			=> 'postMessage',
+		'sanitize_callback'	=> 'sanitize_text_field'
+	));
+
+	$wp_customize->add_control( 'customize_tagline', array(
+		'section'   		=> 'title_tagline',
+		'label'     		=> __( 'Hide tagline', 'uptown' ),
+		'type'      		=> 'checkbox',
+		'settings'			=> 'deactivate_tagline'
+	));
+
+	// Add setting header right
+	$wp_customize->add_setting(
+		'header-right',
+		array(
+			'default' 			=> __( 'Call us today - 1 (800) 234 567', 'uptown' ),
+			'type' 				=> 'option',
+			'sanitize_callback' => 'sanitize_text_field'
+		)
+	);
+
+	$wp_customize->add_control(
+		new WP_Customize_Control(
+			$wp_customize,
+			'customize_header-right',
+			array(
+				'label'    => __( 'Header Right', 'uptown' ),
+				'section'  => 'title_tagline',
+				'settings' => 'header-right'
+			)
+		)
+	);
+
+}
+
+
+/**
  * Register custom subheader options
  *
  * @param object $wp_customize WP_Customize_Manager Theme Customizer object
