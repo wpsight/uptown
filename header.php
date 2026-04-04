@@ -94,6 +94,9 @@
 	
 	<?php if (has_nav_menu('primary')) : ?>
 	<div class="menu-container site-navigation-wrap">
+		<button class="menu-button" aria-controls="site-navigation" aria-expanded="false">
+			<?php esc_html_e( 'Menu', 'uptown' ); ?>
+		</button>
 	<div id="site-header-menu" class="site-header-menu site-navigation-wrap">
 		<nav id="site-navigation" class="main-navigation clear" role="navigation" aria-label="<?php _e( 'Primary menu', 'uptown' ); ?>">
 			

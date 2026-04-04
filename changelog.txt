@@ -1,3 +1,4 @@
 *** WPCasa upTown ***
 Version 2.0.0
+* NEW: Added full responsive condition
 * Improved: All JS files have been minified to speed up loading time.

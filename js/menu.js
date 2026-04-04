@@ -18,11 +18,12 @@ https://github.com/wpaccessibility/a11ythemepatterns/tree/master/menu-keyboard-a
     var siteHeaderMenu   = menuContainer.find( '#site-header-menu' );
     var siteNavigation   = menuContainer.find( '#site-navigation' );
 
-    // If you are using WordPress, and do not need to localise your script, or if you are not using WordPress, then uncomment the next line
-    var screenReaderText = {"expand":"Expand child menu","collapse":"Collapse child menu"};
+    var localizedScreenReaderText = window.uptownMenuL10n || {};
+    localizedScreenReaderText.expand = localizedScreenReaderText.expand || '';
+    localizedScreenReaderText.collapse = localizedScreenReaderText.collapse || '';
 
     var dropdownToggle   = $('<button />', {'class': 'dropdown-toggle','aria-expanded': false})
-    .append($('<span />', {'class': 'screen-readers',text: screenReaderText.expand}));
+    .append($('<span />', {'class': 'screen-readers',text: localizedScreenReaderText.expand}));
 
 
     // Toggles the menu button
@@ -55,7 +56,7 @@ https://github.com/wpaccessibility/a11ythemepatterns/tree/master/menu-keyboard-a
     // Toggles the sub-menu when dropdown toggle button clicked
     siteHeaderMenu.find( '.dropdown-toggle' ).click( function(e) {
 
-        screenReaderSpan = $(this).find( '.screen-readers' );
+        var screenReaderSpan = $(this).find( '.screen-readers' );
 
         e.preventDefault();
         $(this).toggleClass( 'toggled-on' );
@@ -66,8 +67,8 @@ https://github.com/wpaccessibility/a11ythemepatterns/tree/master/menu-keyboard-a
         ? 'true' : 'false' );
         // jscs:enable
         screenReaderSpan.text( screenReaderSpan.text() ===
-        screenReaderText.expand ? screenReaderText.collapse :
-        screenReaderText.expand );
+        localizedScreenReaderText.expand ? localizedScreenReaderText.collapse :
+        localizedScreenReaderText.expand );
     });
 
     // Adds a class to sub-menus for styling

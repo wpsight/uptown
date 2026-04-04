@@ -1319,3 +1319,272 @@ div.sharedaddy div.sd-block {
 div.sharedaddy h3.sd-title:before {
   display: none !important;
 }
+
+
+/* =Responsive
+----------------------------------------------- */
+
+@media only screen and (max-width: 1100px) {
+  .site-header,
+  .main-navigation,
+  .site-subheader,
+  .site-content {
+    width: auto;
+    max-width: 1100px;
+    box-sizing: border-box;
+  }
+}
+
+@media only screen and (max-width: 991px) {
+  .wpsight-listings-search .listings-search-default {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  #primary,
+  #secondary,
+  .archive .entry-image,
+  .blog .entry-image,
+  .search .entry-image,
+  .image-gallery-item,
+  [class*="navigation"] .nav-next,
+  [class*="navigation"] .nav-previous {
+    float: none;
+    width: 100%;
+  }
+
+  #primary,
+  #secondary {
+    margin-bottom: 40px;
+  }
+
+  .site-header,
+  .site-subheader,
+  .site-content {
+    padding: 40px 24px 0;
+  }
+
+  .site-header {
+    padding-bottom: 24px;
+  }
+
+  .main-navigation {
+    padding: 0 24px 24px;
+  }
+
+  .site-footer {
+    padding: 40px 24px;
+  }
+
+  .site-header-right,
+  .entry-title-meta {
+    position: static;
+  }
+
+  .site-header-right {
+    margin-top: 20px;
+  }
+
+  .site-branding,
+  .hero-title {
+    font-size: 3.2rem;
+  }
+
+  .site-description {
+    margin-top: 10px;
+  }
+
+  .site-subheader .wpsight-listings-search {
+    padding: 24px 16px 16px;
+  }
+
+  .wpsight-listings-search,
+  .wpsight-listings-search.vertical {
+    padding: 24px 16px 16px;
+  }
+
+  .wpsight-listings-search:after {
+    display: table;
+    clear: both;
+    content: "";
+  }
+
+  .wpsight-listings-search .listings-search-field {
+    padding-right: 0;
+  }
+
+  .wpsight-listings-search .listings-search-field-submit {
+    order: 99;
+  }
+
+  .wpsight-listings-search .listings-search-field-submit,
+  .wpsight-listings-search.vertical .listings-search-field-submit {
+    position: static;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    width: 100% !important;
+    margin-bottom: 16px;
+  }
+
+  .wpsight-listings-search .listings-search-field-submit input {
+    width: 100%;
+  }
+
+  .wpsight-listings-search .listings-search-reset,
+  .wpsight-listings-search .listings-search-advanced-toggle {
+    position: static;
+    display: inline-block;
+    height: auto;
+    margin: 0;
+    font-size: 1.2rem;
+    line-height: 1.4;
+  }
+
+  .wpsight-listings-search .listings-search-reset {
+    float: left;
+  }
+
+  .wpsight-listings-search .listings-search-advanced-toggle {
+    float: right;
+    text-align: right;
+  }
+
+  .hero-button .button,
+  .wpcf7-submit {
+    max-width: 100%;
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+  }
+
+  .page-title h1 {
+    max-width: 100%;
+    margin-bottom: 15px;
+  }
+
+  .entry-title-meta span {
+    margin: 0 20px 10px 0;
+  }
+
+  .title-actions {
+    float: none;
+    padding-top: 12px;
+  }
+
+  .archive .entry-image,
+  .blog .entry-image,
+  .search .entry-image {
+    margin: 0 0 20px;
+  }
+
+  .comment-author .avatar {
+    float: none;
+    display: block;
+    margin-bottom: 15px;
+  }
+
+  .pagination {
+    margin-bottom: 40px;
+  }
+
+  .pagination ul {
+    display: block;
+  }
+
+  .pagination .page-numbers:not(ul) {
+    float: none;
+    display: inline-block;
+    margin: 0 4px 8px 0;
+    border-left-width: 1px;
+  }
+
+  .image-gallery-item:nth-child(odd) {
+    margin-right: 0;
+  }
+}
+
+@media only screen and (min-width: 600px) and (max-width: 991px) {
+  .wpsight-listings-search .listings-search-field {
+    width: 50% !important;
+    padding-right: 0;
+  }
+
+  .wpsight-listings-search .listings-search-field-keyword,
+  .wpsight-listings-search .listings-search-field-submit,
+  .wpsight-listings-search .listings-search-field.width-full {
+    width: 100% !important;
+  }
+
+  .wpsight-listings-search .listings-search-field:not(.listings-search-field-keyword):not(.listings-search-field-submit):not(.width-full):nth-child(odd) {
+    padding-right: 10px;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  #primary {
+    float: left;
+    width: 62%;
+    margin-bottom: 0;
+  }
+
+  #secondary {
+    float: right;
+    width: 32%;
+    margin-bottom: 0;
+  }
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1059px) {
+  #primary {
+    float: left;
+    width: 62%;
+  }
+
+  #secondary {
+    float: right;
+    width: 32%;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  body,
+  button,
+  input,
+  select,
+  textarea {
+    font-size: 1.5rem;
+  }
+
+  .site-header,
+  .site-subheader,
+  .site-content {
+    padding: 32px 16px 0;
+  }
+
+  .main-navigation {
+    padding: 0 16px 16px;
+  }
+
+  .site-footer {
+    padding: 32px 16px;
+  }
+
+  .site-branding,
+  .hero-title {
+    font-size: 2.6rem;
+  }
+
+  .main-navigation ul ul a {
+    width: auto;
+  }
+
+  .entry-title-meta span {
+    display: block;
+    margin: 0 0 10px;
+  }
+
+  .site-main [class*="navigation"] {
+    padding-bottom: 40px;
+  }
+}

@@ -238,10 +238,14 @@ function uptown_scripts() {
 
 	wp_enqueue_script( 'uptown-menu', UPTOWN_THEME_URI . 'js/menu' . $asset_suffix . '.js', array( 'jquery' ), UPTOWN_THEME_VERSION, array( 'in_footer' => true ) );
 
-	wp_localize_script( 'uptown-menu', 'screenReaderText', array(
-		'expand'   => __( 'Expand child menu', 'uptown' ),
-		'collapse' => __( 'Collapse child menu', 'uptown' ),
-   ));
+	wp_localize_script(
+		'uptown-menu',
+		'uptownMenuL10n',
+		array(
+			'expand'   => __( 'Expand child menu', 'uptown' ),
+			'collapse' => __( 'Collapse child menu', 'uptown' ),
+		)
+	);
 
 }
 
