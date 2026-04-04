@@ -1510,6 +1510,11 @@ div.sharedaddy h3.sd-title:before {
     padding-right: 0;
   }
 
+  .wpsight-listings-search .listings-search-field.width-auto{
+    width: 100% !important;
+    padding-right: 0;
+  }
+
   .wpsight-listings-search .listings-search-field-keyword,
   .wpsight-listings-search .listings-search-field-submit,
   .wpsight-listings-search .listings-search-field.width-full {
