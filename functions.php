@@ -38,6 +38,19 @@ else {
 }
 
 /**
+ * Get the asset suffix depending on the current environment.
+ *
+ * @return string
+ */
+function uptown_get_asset_suffix() {
+	if ( in_array( wp_get_environment_type(), array( 'development', 'local' ), true ) ) {
+		return '';
+	}
+
+	return '.min';
+}
+
+/**
  * Load CSS
  */
 if ( ! function_exists( 'uptown_load_styles' ) ) {
@@ -205,6 +218,7 @@ function uptown_widgets_init() {
 add_action( 'wp_enqueue_scripts', 'uptown_scripts' );
 
 function uptown_scripts() {
+	$asset_suffix = uptown_get_asset_suffix();
 
 	wp_enqueue_style( 'uptown-style', get_stylesheet_uri() );
 
@@ -212,9 +226,9 @@ function uptown_scripts() {
 		wp_enqueue_script( 'comment-reply' );
 
 	if ( is_singular() && wp_attachment_is_image() )
-		wp_enqueue_script( 'uptown-keyboard-image-navigation', UPTOWN_THEME_URI . 'js/keyboard-image-navigation.js', array( 'jquery' ), '20120202' );
+		wp_enqueue_script( 'uptown-keyboard-image-navigation', UPTOWN_THEME_URI . 'js/keyboard-image-navigation' . $asset_suffix . '.js', array( 'jquery' ), UPTOWN_THEME_VERSION, true );
 	
-	wp_register_style( 'oswald-lora', UPTOWN_THEME_URI . 'uptown-fonts.min.css', false, UPTOWN_THEME_VERSION, 'all' );
+	wp_register_style( 'oswald-lora', UPTOWN_THEME_URI . 'uptown-fonts' . $asset_suffix . '.css', false, UPTOWN_THEME_VERSION, 'all' );
 	wp_enqueue_style( 'oswald-lora');
 
 	// Accessible menu following https://github.com/argenteum/accessible-nav-wp
@@ -222,7 +236,7 @@ function uptown_scripts() {
 
 	wp_enqueue_style( 'font-awesome', UPTOWN_THEME_URI . 'css/all.min.css' );
 
-	wp_enqueue_script( 'uptown-menu', UPTOWN_THEME_URI . 'js/menu.js', array( 'jquery' ), UPTOWN_THEME_VERSION, array( 'in_footer' => true ) );
+	wp_enqueue_script( 'uptown-menu', UPTOWN_THEME_URI . 'js/menu' . $asset_suffix . '.js', array( 'jquery' ), UPTOWN_THEME_VERSION, array( 'in_footer' => true ) );
 
 	wp_localize_script( 'uptown-menu', 'screenReaderText', array(
 		'expand'   => __( 'Expand child menu', 'uptown' ),

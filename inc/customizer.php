@@ -38,7 +38,7 @@ function uptown_customize_register( $wp_customize ) {
 add_action( 'customize_preview_init', 'uptown_customize_preview_js' );
 
 function uptown_customize_preview_js() {
-	wp_enqueue_script( 'uptown_customizer', UPTOWN_THEME_URI . 'js/customizer.js', array( 'customize-preview' ), '20131017', true );
+	wp_enqueue_script( 'uptown_customizer', UPTOWN_THEME_URI . 'js/customizer' . uptown_get_asset_suffix() . '.js', array( 'customize-preview' ), UPTOWN_THEME_VERSION, true );
 }
 
 /**
