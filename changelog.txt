@@ -2,4 +2,5 @@
 Version 2.0.0
 * NEW: Added full responsive condition
 * NEW: Added full compatibility with WordPress 7.0
+* Fix: Subheader background image was not found
 * Improved: All JS files have been minified to speed up loading time.
