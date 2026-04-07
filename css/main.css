@@ -1564,7 +1564,7 @@ div.sharedaddy h3.sd-title:before {
   .site-header,
   .site-subheader,
   .site-content {
-    padding: 32px 16px 0;
+    padding: 32px 16px;
   }
 
   .main-navigation {
