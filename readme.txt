@@ -82,6 +82,9 @@ Yes, upTown is fully GDPR-compliant. It does not load anything from a third-part
 * Very first version 1.0
 
 == Upgrade Notice ==
+= 2.0.0 =
+Our theme is now responsive and works fully on mobile devices and tablets.
+
 = 1.4.4 =
 We have successfully tested upTown with WordPress 6.9
 
