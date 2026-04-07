@@ -2,8 +2,8 @@
 Contributors: wpsight, kybernetikservices, mrinal013
 Tags: two-columns, right-sidebar, grid-layout, custom-background, custom-colors, custom-header, custom-menu, editor-style, featured-images, full-width-template, sticky-post, threaded-comments, translation-ready
 Requires at least: 5.0
-Tested up to: 6.9
-Stable tag: 1.4.5
+Tested up to: 7.0
+Stable tag: 2.0.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -23,6 +23,12 @@ In general, yes. But you get the full power of upTown when you use it for clear,
 Yes, upTown is fully GDPR-compliant. It does not load anything from a third-party server, such as Google Fonts or other data. Please keep in mind that this only applies to the theme. If you use additional plugins or display your listings on a Google Map, please make sure to take care of the GDPR your self.
 
 == Changelog ==
+= 2.0.0 =
+* We added full responsive condition
+* Successfully tested with WordPress 7.0
+* We fixed a background image was not found for the subheader
+* We improved all JS files and have been minified them to speed up loading time.
+
 = 1.4.5 =
 * Successfully tested with WordPress 6.9
 
