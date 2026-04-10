@@ -1,16 +1,34 @@
-=== upTown ===
+=== upTown Real Estate ===
 Contributors: wpsight, kybernetikservices, mrinal013
-Tags: two-columns, right-sidebar, grid-layout, custom-background, custom-colors, custom-header, custom-menu, editor-style, featured-images, full-width-template, sticky-post, threaded-comments, translation-ready
+Tags: real estate, property listings, real estate agency, realty, property management, WPCasa, agent, listings, two-columns, right-sidebar, grid-layout, custom-background, custom-colors, custom-header, custom-menu, editor-style, featured-images, full-width-template, sticky-post, threaded-comments, translation-ready, RTL language support
 Requires at least: 5.0
 Tested up to: 7.0
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-upTown is a clean theme. Build in combination with the WPCasa plugin a fully-featured real estate website with listing editor and property search. Take a look at the [fully functional demo site](https://demo.wpcasa.com/uptown).
+Real estate WordPress theme for agencies, agents, and property listings. Powered by WPCasa for professional and fully-featured real estate website with listing editor and property search.
 
 == Description ==
-upTown is a simple and clean personal blog theme. Use it in combination with the WPCasa plugin to easily build a fully-featured real estate website with listing editor and property search. Take a look at the [fully functional demo site](https://demo.wpcasa.com/uptown).
+Real estate professionals deserve a theme built for their needs.
+upTown is a free WordPress real estate theme designed for agencies, independent agents, and property management companies.
+
+Built on WPCasa, upTown provides a clean, modern design optimized for property listings, agent profiles, and real estate lead generation.
+
+== Key Features ==
+- Purpose-built for real estate websites and property listings
+- Compatible with the WPCasa real estate plugin framework
+- Fully responsive design for mobile, tablet, and desktop
+- Clean layout optimized for property search and listings
+- Easy customization via the WordPress Customizer
+- Translation-ready for multilingual real estate sites
+- Compatible with popular page builders
+
+Whether you run a small real estate agency or manage hundreds of property listings, upTown gives you a professional foundation to showcase properties and convert visitors into leads.
+
+== Part of the WPCasa Ecosystem ==
+
+upTown is built for use with WPCasa, a powerful real estate plugin for WordPress. Extend your real estate website with a growing library of add-ons – from advanced property search and Google Maps integration to mortgage calculators, agent management, and more. The WPCasa ecosystem gives you the flexibility to build exactly the real estate website your business needs.
 
 == Frequently Asked Questions ==
 
@@ -18,11 +36,22 @@ upTown is a simple and clean personal blog theme. Use it in combination with the
 
 In general, yes. But you get the full power of upTown when you use it for clear, stunning real estate websites.
 
+= Why does the starter preview link to the WPCasa preview? =
+
+The default starter preview for upTown is intentionally minimal. A complete preview with installed and configured property listings is available through the WPCasa plugin preview on WordPress.org.
+
 = Is this theme GDPR-compliant? =
 
 Yes, upTown is fully GDPR-compliant. It does not load anything from a third-party server, such as Google Fonts or other data. Please keep in mind that this only applies to the theme. If you use additional plugins or display your listings on a Google Map, please make sure to take care of the GDPR your self.
 
 == Changelog ==
+= 2.0.1 =
+* Improved plugin description and readme for better discoverability
+* Updated tags to improve visibility in the WordPress Theme Directory
+* Clarified WPCasa ecosystem integration in the description
+* Updated short description to better reflect theme's real estate focus
+* Added documentation for the minimal starter preview and theme demo link
+
 = 2.0.0 =
 * We added full responsive condition
 * Successfully tested with WordPress 7.0

@@ -118,14 +118,15 @@ function uptown_customize_register_subheader( $wp_customize ) {
 	
 	// Add subheader content
 	
-	$default  = '<div class="hero-title">Important Headline</div>' . "\n\n";
+	// Set the default hero content for installations without WPCasa.
+	$default  = '<div class="hero-title">' . esc_html__( 'See The Full WPCasa Preview', 'uptown' ) . '</div>' . "\n\n";
 	
 	$default .= '<div class="hero-text">' . "\n";
-	$default .= "\t" . '<p>Duis mollis, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit. Donec sed odio dui. Donec sed odio dui. Cras mattis consectetur purus sit amet fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget quam. <a href="#">Duis mollis</a>, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit. Donec sed odio dui. Donec sed odio dui. Cras mattis consectetur purus sit amet fermentum.</p>' . "\n";
+	$default .= "\t" . '<p>' . esc_html__( 'This starter preview shows the theme with minimal content. For a complete preview of upTown Real Estate with WPCasa installed and configured, open the theme demo.', 'uptown' ) . '</p>' . "\n";
 	$default .= '</div>' . "\n\n";
 	
 	$default .= '<div class="hero-button">' . "\n";
-	$default .= "\t" . '<a href="#" class="button">Call To Action</a>' . "\n";
+	$default .= "\t" . '<a href="' . esc_url( 'http://try.wpcasa.com/?item=uptown' ) . '" class="button">' . esc_html__( 'Open full upTown Demo', 'uptown' ) . '</a>' . "\n";
 	$default .= '</div>';
 
 	if( !function_exists( 'is_plugin_active' ) ) {
