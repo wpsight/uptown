@@ -42,6 +42,18 @@ function uptown_customize_preview_js() {
 }
 
 /**
+ * Sanitize checkbox values.
+ *
+ * @param mixed $checked Checkbox value.
+ * @return bool
+ *
+ * @since 2.1.0
+ */
+function uptown_sanitize_checkbox( $checked ) {
+	return (bool) $checked;
+}
+
+/**
  * Register custom customizer logo options
  *
  * @param object $wp_customize WP_Customize_Manager Theme Customizer object
@@ -88,6 +100,50 @@ function uptown_customize_register_logo( $wp_customize ) {
 				'section'  => 'title_tagline',
 				'settings' => 'header-right'
 			)
+		)
+	);
+
+}
+
+/**
+ * Register custom font options.
+ *
+ * @param object $wp_customize WP_Customize_Manager Theme Customizer object
+ * @uses $wp_customize->add_section()
+ * @uses $wp_customize->add_setting()
+ * @uses $wp_customize->add_control()
+ *
+ * @since 2.1.0
+ */
+add_action( 'customize_register', 'uptown_customize_register_fonts' );
+
+function uptown_customize_register_fonts( $wp_customize ) {
+
+	$wp_customize->add_section(
+		'uptown_fonts',
+		array(
+			'title'    => __( 'Fonts', 'uptown' ),
+			'priority' => 35,
+		)
+	);
+
+	$wp_customize->add_setting(
+		'load_font_awesome',
+		array(
+			'default'           => true,
+			'type'              => 'theme_mod',
+			'sanitize_callback' => 'uptown_sanitize_checkbox',
+		)
+	);
+
+	$wp_customize->add_control(
+		'uptown_load_font_awesome',
+		array(
+			'label'       => __( 'Load Font Awesome', 'uptown' ),
+			'description' => __( 'Enable the bundled Font Awesome stylesheet.', 'uptown' ),
+			'section'     => 'uptown_fonts',
+			'settings'    => 'load_font_awesome',
+			'type'        => 'checkbox',
 		)
 	);
 

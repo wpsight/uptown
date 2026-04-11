@@ -50,6 +50,7 @@ Yes, upTown is fully GDPR-compliant. It does not load anything from a third-part
 * Moved the review notice logic into a dedicated inc/review.php file
 * Added one-time default values for site title and tagline so they are visible in the Customizer on first setup
 * Added official WordPress Playground detection to prefill the Customizer logo with the bundled theme logo
+* Added feature to Enable or disable the bundled Font Awesome in the Customizer
 * Removed unused files
 
 = 2.0.1 =

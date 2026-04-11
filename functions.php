@@ -51,6 +51,17 @@ function uptown_get_asset_suffix() {
 }
 
 /**
+ * Check if the bundled Font Awesome stylesheet should be loaded.
+ *
+ * @return bool
+ *
+ * @since 2.1.0
+ */
+function uptown_is_font_awesome_enabled() {
+	return (bool) get_theme_mod( 'load_font_awesome', true );
+}
+
+/**
  * Load CSS
  */
 if ( ! function_exists( 'uptown_load_styles' ) ) {
@@ -64,7 +75,9 @@ if ( ! function_exists( 'uptown_load_styles' ) ) {
 		// Accessible menu following https://github.com/argenteum/accessible-nav-wp
 		wp_enqueue_style( 'uptown-menu', UPTOWN_THEME_URI . 'css/menu' . $style_suffix . '.css', array(), UPTOWN_THEME_VERSION, 'all' );
 
-		wp_enqueue_style( 'font-awesome', UPTOWN_THEME_URI . 'css/all' . $style_suffix . '.css', array(), UPTOWN_THEME_VERSION, 'all' );
+		if ( uptown_is_font_awesome_enabled() ) {
+			wp_enqueue_style( 'font-awesome', UPTOWN_THEME_URI . 'css/all' . $style_suffix . '.css', array(), UPTOWN_THEME_VERSION, 'all' );
+		}
 
 		wp_enqueue_style( 'uptown',
 		                  get_template_directory_uri() . '/css/main' . $style_suffix . '.css',
@@ -252,7 +265,7 @@ function uptown_scripts() {
 /**
  * Implement site identity defaults and fallbacks.
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 require UPTOWN_THEME_DIR . 'inc/site-identity.php';
 
@@ -260,7 +273,7 @@ require UPTOWN_THEME_DIR . 'inc/site-identity.php';
 /**
  * Implement the admin review notice.
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 require UPTOWN_THEME_DIR . 'inc/review.php';
 

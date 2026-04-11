@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  *
  * @return string
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 function uptown_get_default_site_title() {
 	return __( 'upTown Real Estate', 'uptown' );
@@ -25,7 +25,7 @@ function uptown_get_default_site_title() {
  *
  * @return string
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 function uptown_get_default_site_tagline() {
 	return __( 'A WPCasa WordPress Real Estate Theme', 'uptown' );
@@ -36,7 +36,7 @@ function uptown_get_default_site_tagline() {
  *
  * @return string
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 function uptown_get_default_logo_url() {
 	return UPTOWN_THEME_URI . 'img/logo.png';
@@ -50,7 +50,7 @@ function uptown_get_default_logo_url() {
  *
  * @return bool
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 function uptown_is_official_wordpress_playground() {
 	$host = '';
@@ -72,7 +72,7 @@ function uptown_is_official_wordpress_playground() {
  *
  * @return bool
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 function uptown_is_playground_default_logo_enabled() {
 	return uptown_is_official_wordpress_playground();
@@ -81,7 +81,7 @@ function uptown_is_playground_default_logo_enabled() {
 /**
  * Set default site identity values when they are empty.
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 function uptown_set_default_site_identity() {
 	$site_title   = trim( (string) get_option( 'blogname', '' ) );
@@ -102,7 +102,7 @@ function uptown_set_default_site_identity() {
  * The defaults should be visible in the Customizer on first setup, but they
  * must not be enforced after a user intentionally clears them again.
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 function uptown_initialize_default_site_identity_once() {
 	if ( get_option( 'uptown_site_identity_initialized', false ) ) {
@@ -119,7 +119,7 @@ add_action( 'after_switch_theme', 'uptown_initialize_default_site_identity_once'
  *
  * @return bool True on success.
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 function uptown_set_playground_default_logo() {
 	$logo_file = UPTOWN_THEME_DIR . 'img/logo.png';
@@ -174,7 +174,7 @@ function uptown_set_playground_default_logo() {
 /**
  * Set the default logo once in WordPress Playground.
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 function uptown_maybe_set_playground_default_logo() {
 	if ( ! uptown_is_playground_default_logo_enabled() ) {
@@ -199,7 +199,7 @@ add_action( 'admin_init', 'uptown_maybe_set_playground_default_logo' );
 /**
  * Keep older installations compatible with the default site identity values.
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 function uptown_maybe_set_default_site_identity() {
 	uptown_initialize_default_site_identity_once();

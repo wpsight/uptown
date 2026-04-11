@@ -24,7 +24,7 @@ if ( ! defined( 'UPTOWN_REVIEW_NOTICE_URL' ) ) {
 /**
  * Set the initial timestamp for the admin review notice.
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 function uptown_set_review_notice_timestamp() {
 	update_option( UPTOWN_REVIEW_NOTICE_OPTION, current_time( 'timestamp' ) );
@@ -35,7 +35,7 @@ add_action( 'after_switch_theme', 'uptown_set_review_notice_timestamp' );
  * Make sure the review notice timestamp exists.
  * This keeps existing installations compatible.
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 function uptown_maybe_set_review_notice_timestamp() {
 	if ( get_option( UPTOWN_REVIEW_NOTICE_OPTION, false ) ) {
@@ -51,7 +51,7 @@ add_action( 'admin_init', 'uptown_maybe_set_review_notice_timestamp' );
  *
  * @return bool True when the notice should be shown.
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 function uptown_should_show_review_notice() : bool {
 	$timestamp = absint( get_option( UPTOWN_REVIEW_NOTICE_OPTION, 0 ) );
@@ -76,7 +76,7 @@ function uptown_should_show_review_notice() : bool {
  *
  * @return string
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 function uptown_get_review_notice_recipient_name() : string {
 	$current_user = wp_get_current_user();
@@ -99,7 +99,7 @@ function uptown_get_review_notice_recipient_name() : string {
  *
  * @return array
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 function uptown_get_review_notice_allowed_html() : array {
 	return array(
@@ -118,7 +118,7 @@ function uptown_get_review_notice_allowed_html() : array {
 /**
  * Enqueue assets for the admin review notice.
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 function uptown_enqueue_review_notice_assets() {
 	$styles = '
@@ -283,7 +283,7 @@ add_action( 'admin_enqueue_scripts', 'uptown_enqueue_review_notice_assets' );
 /**
  * Display the admin review notice.
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 function uptown_notice_review() {
 	if ( ! uptown_should_show_review_notice() ) {
@@ -338,7 +338,7 @@ add_action( 'admin_notices', 'uptown_notice_review' );
 /**
  * Store the dismiss state for the current user.
  *
- * @since 2.0.2
+ * @since 2.1.0
  */
 function uptown_dismiss_review_notice() {
 	if ( ! current_user_can( 'manage_options' ) ) {
