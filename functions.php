@@ -250,6 +250,14 @@ function uptown_scripts() {
 }
 
 /**
+ * Implement site identity defaults and fallbacks.
+ *
+ * @since 2.0.2
+ */
+require UPTOWN_THEME_DIR . 'inc/site-identity.php';
+
+
+/**
  * Implement the admin review notice.
  *
  * @since 2.0.2

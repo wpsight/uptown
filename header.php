@@ -43,17 +43,15 @@
 			 * If not the regular logo is used.
 			 */
 
-			// set default logo
-			$logo = apply_filters( 'wpsight_uptown_logo', UPTOWN_THEME_URI . '/img/logo.png' );
+			$logo = '';
 
-            // remove default logo when site name (title) exists
-			if( ! empty( get_bloginfo( 'name' ) ) ) {
-				$logo = '';
+			if ( uptown_is_playground_default_logo_enabled() ) {
+				$logo = apply_filters( 'wpsight_uptown_logo', uptown_get_default_logo_url() );
 			}
 
-            // we get the custom logo, if available
+			// We get the custom logo, if available.
 			$custom_logo_id = get_theme_mod( 'custom_logo' );
-            if( $custom_logo_id ) {
+			if ( $custom_logo_id ) {
 				$arr  = wp_get_attachment_image_src( $custom_logo_id , 'full' );
 				$logo = apply_filters( 'wpsight_uptown_logo', $arr[0] );
 			}
@@ -61,22 +59,22 @@
 			if ( ! empty( $logo ) ) {
 				?>
 				<div class="site-branding">
-					<a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home"><img src="<?php echo esc_url( $logo ); ?>" alt="<?php bloginfo( 'name' ); ?>" /></a>
+					<a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home"><img src="<?php echo esc_url( $logo ); ?>" alt="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?>" /></a>
 				</div><!-- #site-branding -->			
 				<?php
-			} else {
+			} elseif ( ! empty( get_bloginfo( 'name' ) ) ) {
 				?>
 				<div class="site-branding">
-					<a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home"><?php bloginfo( 'name' ); ?></a>
+					<a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home"><?php echo esc_html( get_bloginfo( 'name' ) ); ?></a>
 				</div><!-- #site-branding -->
 				<?php
 			}
 
 			$show_description = get_theme_mod( 'deactivate_tagline' );
-			if ( empty( $show_description ) ) {
+			if ( empty( $show_description ) && ! empty( get_bloginfo( 'description' ) ) ) {
 				$description_tag = is_front_page() ? 'p' : 'div';
 				?>
-				<<?php echo esc_html( $description_tag ); ?> class="site-description"><?php echo esc_html( bloginfo( 'description' ) ); ?></<?php echo esc_html( $description_tag ); ?>> 
+				<<?php echo esc_html( $description_tag ); ?> class="site-description"><?php echo esc_html( get_bloginfo( 'description' ) ); ?></<?php echo esc_html( $description_tag ); ?>>
 				<?php
 			}
 			

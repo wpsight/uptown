@@ -47,6 +47,9 @@ Yes, upTown is fully GDPR-compliant. It does not load anything from a third-part
 == Changelog ==
 = 2.0.2 =
 * Added an admin notice asking users to review upTown on WordPress.org
+* Moved the review notice logic into a dedicated inc/review.php file
+* Added one-time default values for site title and tagline so they are visible in the Customizer on first setup
+* Added official WordPress Playground detection to prefill the Customizer logo with the bundled theme logo
 
 = 2.0.1 =
 * Improved plugin description and readme for better discoverability
@@ -115,7 +118,7 @@ Yes, upTown is fully GDPR-compliant. It does not load anything from a third-part
 
 == Upgrade Notice ==
 = 2.0.2 =
-This release adds a dismissible admin review notice for upTown and moves the feature into a dedicated include file.
+This release adds a dismissible admin review notice, initializes site title and tagline once for first setup, and prefills the bundled logo in the official WordPress Playground.
 
 = 2.0.0 =
 Our theme is now responsive and works fully on mobile devices and tablets.
