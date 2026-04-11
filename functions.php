@@ -249,6 +249,13 @@ function uptown_scripts() {
 
 }
 
+/**
+ * Implement the admin review notice.
+ *
+ * @since 2.0.2
+ */
+require UPTOWN_THEME_DIR . 'inc/review.php';
+
 
 /**
  * Implement helpful helper functions

@@ -3,7 +3,7 @@ Contributors: wpsight, kybernetikservices, mrinal013
 Tags: real estate, property listings, real estate agency, realty, property management, WPCasa, agent, listings, two-columns, right-sidebar, grid-layout, custom-background, custom-colors, custom-header, custom-menu, editor-style, featured-images, full-width-template, sticky-post, threaded-comments, translation-ready, RTL language support
 Requires at least: 5.0
 Tested up to: 7.0
-Stable tag: 2.0.1
+Stable tag: 2.0.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -45,6 +45,9 @@ The default starter preview for upTown is intentionally minimal. A complete prev
 Yes, upTown is fully GDPR-compliant. It does not load anything from a third-party server, such as Google Fonts or other data. Please keep in mind that this only applies to the theme. If you use additional plugins or display your listings on a Google Map, please make sure to take care of the GDPR your self.
 
 == Changelog ==
+= 2.0.2 =
+* Added an admin notice asking users to review upTown on WordPress.org
+
 = 2.0.1 =
 * Improved plugin description and readme for better discoverability
 * Updated tags to improve visibility in the WordPress Theme Directory
@@ -111,6 +114,9 @@ Yes, upTown is fully GDPR-compliant. It does not load anything from a third-part
 * Very first version 1.0
 
 == Upgrade Notice ==
+= 2.0.2 =
+This release adds a dismissible admin review notice for upTown and moves the feature into a dedicated include file.
+
 = 2.0.0 =
 Our theme is now responsive and works fully on mobile devices and tablets.
 
